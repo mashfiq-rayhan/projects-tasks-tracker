@@ -2,6 +2,12 @@
 
 A small, client-side React app for creating projects and managing simple task lists. Clean, focused UI for tracking project due dates and tasks — ideal for lightweight personal project organization. ✅
 
+![Begin](./public/begin.png)
+![New](./public/new.png)
+![Fill](./public/fill.png)
+![Project](./public/project.png)
+![Task](./public/task.png)
+
 ## 🧭 Why this is useful 
 - Quick way to organize projects and their associated tasks.
 - Simple UX for creating projects, adding tasks, and clearing completed items.
